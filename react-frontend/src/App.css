@@ -1,0 +1,103 @@
+
+/* 🌸 Base styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', 'Quicksand', sans-serif;
+  background: linear-gradient(135deg, #ffe6f2 0%, #fff5fa 100%);
+  color: #4A1C40;
+  overflow-x: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+/* ✨ Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 💖 Universal transitions */
+* {
+  transition: all 0.3s ease;
+}
+
+/* 🎀 Scrollbar styling (for girly pastel look) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #f9a8d4, #fbcfe8);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffe4f3;
+}
+
+/* 💫 Link hover shimmer */
+a {
+  position: relative;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #e11d48;
+  text-shadow: 0 0 10px rgba(255, 182, 193, 0.6);
+}
+
+/* 🌷 Button glow hover effect (matches your PrimaryButton) */
+button {
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(255, 153, 204, 0.6);
+}
+
+/* 🌸 Navbar shadow animation */
+nav {
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 10px rgba(255, 192, 203, 0.3);
+}
+
+/* 🌼 Soft glow for active elements */
+.active {
+  color: #d946ef !important;
+  text-shadow: 0 0 8px rgba(236, 72, 153, 0.5);
+}
+
+/* 💕 Animated gradient text (can be reused for titles) */
+.gradient-text {
+  background: linear-gradient(90deg, #ec4899, #f472b6, #fbcfe8);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: shine 6s linear infinite;
+  background-size: 300% 300%;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 🌸 Floating subtle animation for any decorative element */
+@keyframes floaty {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
